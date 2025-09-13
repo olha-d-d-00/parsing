@@ -1,0 +1,11 @@
+pandas
+openpyxl
+XlsxWriter
+pypdf
+python-docx
+olefile
+Pillow
+textract
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib

@@ -1,0 +1,10 @@
+Команда для запуска с локала на локал:
+python collect_metadata.py <local_folder_path> FileName
+Пример:
+python collect_metadata.py ./docs Reports
+__________
+Команда для запуска Google Drive:
+python collect_metadata.py --drive-folder <GoogleDriveFolderID> FileName
+Пример:
+python .\collect_metadata.py --drive-folder 1x1x1xx1x1x1x1x1x1x1x1x1x1 Olha_folder
+
